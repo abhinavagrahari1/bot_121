@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# ChromaDB
+chroma_db/
+*.sqlite3
+
+# Node.js / Frontend
+node_modules/
+/.pnp
+.pnp.js
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+/coverage
+
+# Production
+*.pem
+
+# Vercel
+.vercel
+
+# Debug and comparison scripts
+backend/debug_embeddings.py
+backend/generate_summary_report.py
+backend/setup_embeddings.py
+backend/search_mode_comparison_*.json
+backend/search_mode_comparison_summary.txt
+backend/compare_search_modes.py
+
+
+
